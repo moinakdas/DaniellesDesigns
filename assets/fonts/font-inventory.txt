@@ -1,0 +1,358 @@
+Figma font inventory: source DDesigns.fig, all text layers, including unused concepts.
+Font names and styles are original Figma names. Work Sans / Inter variable TTFs use the appropriate weights. Mplus 1p Bold maps to the upstream M PLUS 1p Bold font.
+
+5:6 | Work Sans | SemiBold | 150.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Accessorize Everything
+7:10 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Company
+8:12 | Work Sans | SemiBold | 120.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Meet George
+8:13 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+10:2 | Rhodium Libre | Regular | 25.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | A lovable giraffe with a heart as warm as his crocheted fur. Learn mor
+10:6 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+10:7 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+10:8 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+23:3 | Zen Kaku Gothic Antique | Black | 32.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 80.0, 'units': 'PERCENT'} | DANIELLE’S DESIGNS
+35:93 | Secular One | Regular | 50.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 5.0, 'units': 'PERCENT'} | Danielle’s Designs
+41:109 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Two years ago, we realized something: college is where dreams go to di
+55:145 | Work Sans | SemiBold | 120.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Accessorize Everything
+71:171 | Zen Kaku Gothic Antique | Black | 32.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 80.0, 'units': 'PERCENT'} | DANIELLE’S DESIGNS
+85:178 | Rhodium Libre | Regular | 25.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Shop Now
+86:189 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | If whispers of praise drift to you from the far reaches of the cosmos,
+86:190 | Work Sans | SemiBold | 120.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Love in Every Stitch
+86:195 | Rhodium Libre | Regular | 25.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Checkmate, Professors
+103:303 | Allura | Regular | 141.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 2.0, 'units': 'PERCENT'} | Danielle’s
+103:304 | Arizonia | Regular | 141.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 2.0, 'units': 'PERCENT'} | Danielle’s
+103:305 | Babylonica | Regular | 141.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 2.0, 'units': 'PERCENT'} | Danielle’s
+104:2 | Calligraffitti | Regular | 141.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 2.0, 'units': 'PERCENT'} | Danielle’s
+104:3 | Calligraffitti | Regular | 141.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 2.0, 'units': 'PERCENT'} | Danielle’s
+104:7 | Babylonica | Regular | 141.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 2.0, 'units': 'PERCENT'} | Danielle’s
+104:11 | Zen Kaku Gothic Antique | Bold | 32.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 80.0, 'units': 'PERCENT'} | CROCHET CABIN
+104:34 | Playfair Display SC | Regular | 100.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 2.0, 'units': 'PERCENT'} | Danielle’s
+104:35 | Zen Kaku Gothic Antique | Bold | 25.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 178.0, 'units': 'PERCENT'} | DESIGNS
+108:21 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | I can't stop gushing about the adorable crochet sloth I received from 
+108:22 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | - Sarah M.
+109:49 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | 5/5
+109:52 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | I'm blown away by the craftsmanship of Danielle's Crochet Corner. I or
+109:53 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | - Melissa D.
+109:54 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | 5/5
+109:90 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Satisfied Customer? Leave a Review
+109:96 | Rhodium Libre | Regular | 80.0 px | line height {'value': 2.2100000381469727, 'units': 'RAW'} | tracking {'value': -3.0, 'units': 'PERCENT'} | 50+
+109:97 | Rhodium Libre | Regular | 22.0 px | line height {'value': 1.2799999713897705, 'units': 'RAW'} | tracking {'value': -3.0, 'units': 'PERCENT'} | Satisfied Customers
+113:101 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Come and adopt our crochet animals. Pair it with our keychains that ma
+113:112 | Rhodium Libre | Regular | 25.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Don’t Break My Heart
+113:235 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+113:236 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+113:237 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+113:238 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Privacy
+113:239 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+113:240 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Etsy
+113:241 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Review
+113:242 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Services
+113:245 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+113:246 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+113:247 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+113:248 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+113:264 | Rhodium Libre | Regular | 300.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | LANDING PAGE
+113:265 | Rhodium Libre | Regular | 300.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | CATALOG
+113:268 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Capitalism at its Finest
+113:269 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | What’s more American than baseball, apple pie, and a failing healthcar
+113:274 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Take My Money
+113:277 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+113:278 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+113:279 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+113:280 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+113:281 | Work Sans | SemiBold | 100.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Terry the Duck
+113:282 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | A lovable duck with a heart as warm as his crocheted feathers. Recentl
+113:286 | Rhodium Libre | Regular | 25.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Buy - $49.99
+113:287 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Donate
+113:288 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Product Info
+113:289 | Rhodium Libre | Regular | 300.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | ABOUT
+113:292 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | A Crochet Hook And A Dream
+113:301 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+113:302 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+113:303 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+113:304 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+127:305 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Who doesn’t love a good rags to riches story? From the well-off suburb
+127:335 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | S
+127:339 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | C
+127:343 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | R
+127:347 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | O
+127:351 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+127:355 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+127:359 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:363 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:367 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:371 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:375 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:379 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:383 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:387 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:391 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:395 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:399 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:403 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:407 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:411 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:415 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:419 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:423 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:427 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:431 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | S
+127:435 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | C
+127:439 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | R
+127:443 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | O
+127:447 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+127:451 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+127:455 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:459 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:463 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:467 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:471 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:475 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:479 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:483 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:487 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:491 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:495 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:499 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:503 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:507 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:511 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:515 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:519 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:523 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+127:542 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Danielle’s Designs was founded in 2021, with the belief that Our desig
+134:14 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+134:15 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+134:16 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+134:17 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+134:26 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | George the Giraffe
+134:37 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+134:38 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+134:39 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+134:40 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+134:58 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | George the Giraffe
+134:59 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Has a PhD in Computational Analytics, is a Nobel Prize winner, and has
+134:60 | Rhodium Libre | Regular | 18.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Product Info
+134:63 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Buy - $49.99
+134:66 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Mariette the Mouse
+134:67 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Was dumped by Stuart Little ten years ago, and never let it go. Curren
+134:68 | Rhodium Libre | Regular | 18.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Product Info
+134:71 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Buy - $49.99
+134:81 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+134:82 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+134:83 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+134:84 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+134:88 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Edgar the  Elephant
+134:89 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Graduated with a degree in Computer Science, and now makes six figures
+134:90 | Rhodium Libre | Regular | 18.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Product Info
+134:93 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Buy - $49.99
+134:103 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+134:104 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+134:105 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+134:106 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+134:107 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Edgar the  Elephant’s Sister
+134:108 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | College dropout. Can’t get a job. Doesn’t make her bed in the morning.
+134:109 | Rhodium Libre | Regular | 18.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Product Info
+134:112 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Buy - $49.99
+134:128 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+134:129 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+134:130 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+134:131 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+134:132 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Pepper The Pig
+134:133 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | When this hit the production line, our lawyers quit on the spot. Now, 
+134:134 | Rhodium Libre | Regular | 18.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Product Info
+134:137 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Buy - $49.99
+135:429 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+135:430 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+135:431 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+135:432 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+135:433 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Tiny Pete
+135:434 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About 3” tall. Will never make the NBA.
+135:435 | Rhodium Libre | Regular | 18.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Product Info
+135:438 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Buy - $49.99
+152:128 | Zen Kaku Gothic Antique | Black | 32.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': 80.0, 'units': 'PERCENT'} | CROCHET CABIN
+173:135 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | While crocheting frames for all her college acceptance letters, 18-yea
+186:140 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Love, Care, and Caffeine
+186:157 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | S
+186:158 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | C
+186:159 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | R
+186:160 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | O
+186:161 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+186:162 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+186:163 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:164 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:165 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:166 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:167 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:168 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:169 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:170 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:171 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:172 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:173 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:174 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:175 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:176 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:177 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:178 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:179 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:180 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:181 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | S
+186:182 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | C
+186:183 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | R
+186:184 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | O
+186:185 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+186:186 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+186:187 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:188 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:189 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:190 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:191 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:192 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:193 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:194 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:195 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:196 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:197 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:198 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:199 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:200 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:201 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:202 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:203 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+186:204 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+193:206 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Spinning yarn is no easy feat, and neither is staying one step ahead o
+196:2 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Love, Care, and Caffeine
+196:3 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Spinning yarn is no easy feat, and neither is staying one step ahead o
+201:38 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | A Crochet Hook And A Dream
+201:39 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Home
+201:40 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+201:41 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+201:42 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+201:56 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | S
+201:57 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | C
+201:58 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | R
+201:59 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | O
+201:60 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+201:61 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+201:62 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:63 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:64 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:65 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:66 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:67 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:68 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:69 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:70 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:71 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:72 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:73 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:74 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:75 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:76 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:77 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:78 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:79 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:80 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | S
+201:81 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | C
+201:82 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | R
+201:83 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | O
+201:84 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+201:85 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | L
+201:86 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:87 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:88 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:89 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:90 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:91 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:92 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:93 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:94 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:95 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:96 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:97 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:98 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:99 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:100 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:101 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:102 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:103 | Vast Shadow | Regular | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | _
+201:104 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | While crocheting frames for all her college acceptance letters, 18-yea
+201:105 | Work Sans | SemiBold | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Love, Care, and Caffeine
+201:106 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Spinning yarn is no easy feat, and neither is staying one step ahead o
+207:25 | Work Sans | SemiBold Italic | 90.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | “The Future is Now, Old Man”
+207:26 | Rhodium Libre | Regular | 24.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | What’s next for Danielle’s Designs? Like everything else, we’ll probab
+207:29 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Reduce. Reuse. Recycle. Every week, the average American consumes abou
+235:38 | Inter | Medium | 30.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': -4.0, 'units': 'PERCENT'} | Monday, April 1
+235:39 | Inter | Semi Bold | 130.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | 4:25
+235:40 | Inter | Medium | 20.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | Verizon
+236:64 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+236:65 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+236:66 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+236:67 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Privacy
+236:68 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Review
+236:69 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Services
+236:70 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Donate
+236:71 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+236:72 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Etsy
+236:74 | Inter | Medium | 30.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': -1.0, 'units': 'PERCENT'} | Notification Center
+239:76 | Inter | Semi Bold | 16.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': -1.0, 'units': 'PERCENT'} | AI Overlords
+240:77 | Inter | Regular | 15.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': -1.0, 'units': 'PERCENT'} | ATTENTION: Our algorithm has detected a 0.01% increase in your likelih
+241:101 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Shop Now
+241:104 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Donate
+241:107 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+250:114 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Etsy
+255:52 | Rhodium Libre | Regular | 300.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | REVIEW
+255:79 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+255:80 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+255:81 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+255:82 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+256:110 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+256:111 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+256:112 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+256:113 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+256:136 | Rhodium Libre | Regular | 300.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | DONATE
+256:137 | Rhodium Libre | Regular | 300.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | KEYCHAINS
+256:143 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+256:144 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+256:145 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+256:146 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+262:7 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+262:8 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+262:9 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+262:10 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+262:33 | Rhodium Libre | Regular | 300.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | CONTACT
+265:36 | Rhodium Libre | Regular | 21.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+307:14 | Orelega One | Regular | 40.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 0.0, 'units': 'PERCENT'} | THERMAL LIGHTHOUSE
+307:21 | Mplus 1p Bold | Bold | 60.0 px | line height {'value': 100.0, 'units': 'PERCENT'} | tracking {'value': 11.0, 'units': 'PERCENT'} | AVAILABLE NOW ON
+362:3 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Two years ago, we realized something: college is where dreams go to di
+362:4 | Work Sans | SemiBold | 120.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Accessorize Everything
+362:8 | Rhodium Libre | Regular | 25.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Checkmate, Professors
+362:11 | Work Sans | SemiBold | 120.0 px | line height {'value': 1.090000033378601, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Love in Every Stitch
+362:12 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Come and adopt our crochet animals. Pair it with our keychains that ma
+362:15 | Rhodium Libre | Regular | 25.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Don’t Break My Heart
+362:24 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | I can't stop gushing about the adorable crochet sloth I received from 
+362:25 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | - Sarah M.
+362:26 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | 5/5
+362:35 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | I'm blown away by the craftsmanship of Danielle's Crochet Corner. I or
+362:36 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | - Melissa D.
+362:37 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | 5/5
+362:60 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Satisfied Customer? Leave a Review
+362:63 | Rhodium Libre | Regular | 80.0 px | line height {'value': 2.2100000381469727, 'units': 'RAW'} | tracking {'value': -3.0, 'units': 'PERCENT'} | 50+
+362:64 | Rhodium Libre | Regular | 22.0 px | line height {'value': 1.2799999713897705, 'units': 'RAW'} | tracking {'value': -3.0, 'units': 'PERCENT'} | Satisfied Customers
+362:65 | Rhodium Libre | Regular | 27.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | If whispers of praise drift to you from the far reaches of the cosmos,
+362:89 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+362:90 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+362:91 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+362:92 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Privacy
+362:93 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Review
+362:94 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Services
+362:95 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Donate
+362:96 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+362:97 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Etsy
+362:99 | Work Sans | SemiBold | 120.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Meet George
+362:100 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Catalog
+362:101 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | About
+362:102 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Contact
+362:103 | Rhodium Libre | Regular | 20.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Instagram
+362:104 | Rhodium Libre | Regular | 25.0 px | line height {'value': 1.5, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | A lovable giraffe with a heart as warm as his crocheted fur. Learn mor
+362:118 | Rhodium Libre | Regular | 25.0 px | line height {'value': 1.190000057220459, 'units': 'RAW'} | tracking {'value': -5.0, 'units': 'PERCENT'} | Shop Now
